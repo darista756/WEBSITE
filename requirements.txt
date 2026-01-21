@@ -1,0 +1,17 @@
+streamlit
+pandas
+numpy
+
+# Excel support
+openpyxl
+xlrd
+xlsxwriter
+
+# Data visualization
+matplotlib
+seaborn
+plotly
+
+# File & utility
+python-dateutil
+pytz
